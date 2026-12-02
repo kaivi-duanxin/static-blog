@@ -141,6 +141,24 @@
 
 .prose .code-block-wrapper > pre {
 	margin: 0;
+	resize: both;
+	min-width: min(16rem, 100%);
+	max-width: 100%;
+	min-height: 8rem;
+}
+
+.blog-preview-layout {
+	/* Keep the article and sidebar centered together; oversized content stays reachable. */
+	justify-content: safe center;
+}
+
+.prose.article-resizable-content {
+	overflow: visible;
+}
+
+.prose.article-resizable-content .code-block-wrapper > pre {
+	max-width: none;
+	margin-inline: auto;
 }
 
 .prose .code-block-copy-btn {
